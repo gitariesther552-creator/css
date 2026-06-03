@@ -1,0 +1,46 @@
+body{
+    background-color: coral;
+}
+h1{
+    color: aqua;
+    background-color: bisque;
+    font-size: 65px;
+    align-self: center;
+    letter-spacing: 20px;
+    word-spacing: 30px;
+    text-decoration: underline;
+    text-align: center;
+}
+div{
+    /* border: solid black 5px; */
+    background-color: aqua;
+    border-top: solid black 5px;
+    border-right: purple double 15px;
+    border-bottom: blue dotted 5px;
+    border-left: groove pink 15px;
+
+    /* below are our margins */
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    margin-left: 50px;
+
+
+    /* padding- area between the border and the content */
+    padding-top: 50px;
+    padding-right: 30px;
+    padding-bottom: 50px;
+    padding-left: 30px;
+
+}
+
+a{
+    text-decoration: none;
+    font-size: 25px;
+    background-color: beige;
+    margin: 20px;
+    padding: 15px;
+    border: solid blue 3px;
+    border-radius: 10px;
+}
+
